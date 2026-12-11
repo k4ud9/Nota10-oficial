@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: faz o site se adaptar à largura do celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nota 10, loja de futebol (projeto escolar)">
+  <title>Clientes | Nota 10</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="cadastro">
+  <header class="topo" id="topo"></header>
+
+  <main id="conteudo">
+    <div class="container">
+      <h1>Cadastro</h1>
+      <p>Seus dados ficam salvos somente neste aparelho.</p>
+      <div class="duas">
+        <section class="painel"><h2>Novo cliente</h2><form class="formulario" id="formCliente" novalidate></form></section>
+        <section class="painel"><h2>Cadastros neste aparelho</h2>
+          <label for="buscaCliente">Filtrar por nome ou cidade</label><input id="buscaCliente" type="search">
+          <div id="listaClientes"></div></section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+
+  <!-- Scripts no final: o HTML aparece antes. A ordem importa. -->
+  <script src="js/dados.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/formularios.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>

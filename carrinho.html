@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: faz o site se adaptar à largura do celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nota 10, loja de futebol (projeto escolar)">
+  <title>Carrinho | Nota 10</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="carrinho">
+  <header class="topo" id="topo"></header>
+
+  <main id="conteudo">
+    <div class="container">
+      <h1>Carrinho</h1>
+      <div id="confirmacao" aria-live="polite"></div>
+      <div class="duas">
+        <section class="painel" id="itens"></section>
+        <section class="painel" id="finalizar">
+          <h2>Dados da entrega</h2>
+          <form class="formulario" id="pedido" novalidate></form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+
+  <!-- Scripts no final: o HTML aparece antes. A ordem importa. -->
+  <script src="js/dados.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/formularios.js"></script>
+  <script src="js/carrinho.js"></script>
+</body>
+</html>

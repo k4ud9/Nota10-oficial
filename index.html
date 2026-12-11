@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: faz o site se adaptar à largura do celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nota 10, loja de futebol (projeto escolar)">
+  <title>Nota 10 | Loja de futebol</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="catalogo">
+  <header class="topo" id="topo"></header>
+
+  <main id="conteudo">
+    <section class="destaque">
+      <div class="container">
+        <h1>Vista a camisa 10</h1>
+        <p>Camisas, chuteiras, bolas e acessórios. Monte seu manto com nome e número.</p>
+        <a class="botao" href="produto.html#1">Montar meu manto</a>
+      </div>
+    </section>
+    <section class="container">
+      <h2>Catálogo</h2>
+      <div class="filtros">
+        <div><label for="busca">Buscar</label><input id="busca" type="search" placeholder="Ex.: bola"></div>
+        <div><label for="categoria">Categoria</label><select id="categoria"><option value="">Todas</option></select></div>
+        <div><label for="marca">Marca</label><select id="marca"><option value="">Todas</option></select></div>
+        <div><label for="ordem">Ordenar</label><select id="ordem">
+          <option value="">Destaques</option><option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option><option value="nome">Nome (A-Z)</option></select></div>
+      </div>
+      <p id="total" aria-live="polite"></p>
+      <div class="grade" id="lista"></div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+
+  <!-- Scripts no final: o HTML aparece antes. A ordem importa. -->
+  <script src="js/dados.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
+
+</body></html>
